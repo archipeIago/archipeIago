@@ -15,7 +15,7 @@
 <a align="center">
 <img src="https://files.catbox.moe/yaemht.gif">  <sub>$\color{#d43b4a}{ㅤㅤㅤㅤ18ㅤ.ㅤ Serbian}$</sub>
   <p align="center">
-<sub>$\color{#B72B47}{selec.ㅤsharingㅤAbelㅤyumeㅤ}$</sub>
+<sub>$\color{#B72B47}{selec.ㅤsharingㅤAbelㅤyumeㅤ}$</sub> <img width="24" src="https://i.postimg.cc/MpX3sFzJ/pink5.png">
 <p align="center">
   <sub>$\color{#9d2958}{ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤshipsㅤdniuf}$</sub>
 <p align="center">
@@ -28,7 +28,8 @@
 </td>
 </tr>
 </table>
-
+<p align="center">
+<img src="https://i.postimg.cc/mZSpZX7W/nurse-hat.webp">
 <p align="center">
 <img src="https://github.com/archipelagonne/archipelagonne/blob/main/assets/Untitled22_20261011045002.png" width="30%">
 
