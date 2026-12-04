@@ -21,7 +21,7 @@
 <p align="center">
  <a href="https://jainatriu.atabook.org/">atabook</a>
  <a href="https://github.com/freakedoutboy">main account</a>
- <a href="https://jainatriu.neocities.org/jainatriu">neocities</a>
+ <a href="https://jainatriu.neocities.org/abel">neocities</a>
   <a href="https://colormytree.me/2026/01JEZHTSXS7E9FSCMFXZMRS60J">color my tree</a>
 <p align="center">
 </td>
