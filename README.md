@@ -39,5 +39,5 @@
 <p align="center">
 <img width="20" src="https://i.postimg.cc/5ypx8mBQ/IMG_1476.gif">
 <a href="https://hits.sh/github.com/BLITZ0BUCKZ0/"><img alt="Hits" src="https://hits.sh/github.com/BLITZ0BUCKZ0.svg?style=for-the-badge&label=sinners&color=bd0533&labelColor=f7cf9c"> 
-<img width="20" src="https://i.postimg.cc/5ypx8mBQ/IMG_1476.gif">
+<img width="20" src="https://file.garden/aOWSpRjTKyHZp9BV/68747470733a2f2f692e706f7374696d672e63632f35797078386d42512f494d475f313437362e676966.gif">
 
