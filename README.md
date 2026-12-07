@@ -35,3 +35,9 @@
 <p align="center">
 <img src="https://github.com/archipelagonne/archipelagonne/blob/main/assets/Untitled22_20261011045002.png" width="30%">
 
+
+<p align="center">
+<img width="20" src="https://i.postimg.cc/5ypx8mBQ/IMG_1476.gif">
+<a href="https://hits.sh/github.com/BLITZ0BUCKZ0/"><img alt="Hits" src="https://hits.sh/github.com/BLITZ0BUCKZ0.svg?style=for-the-badge&label=sinners&color=bd0533&labelColor=f7cf9c"> 
+<img width="20" src="https://i.postimg.cc/5ypx8mBQ/IMG_1476.gif">
+
