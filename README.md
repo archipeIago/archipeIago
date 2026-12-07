@@ -40,11 +40,14 @@
 testing for friend ignore this
 
 <table align="center"><caption>
- <tr><td align="center">
- <p align="center">
-<p float="center">
+ <tr><td align="left">
 <img width="23" src="https://github.com/BLITZ0BUCKZ0/BLITZ0BUCKZ0/blob/main/assets/ghhjfskfksjf.gif" alt="cross1">
-<a href="https://hits.sh/github.com/BLITZ0BUCKZ0/"><img alt="Hits" src="https://hits.sh/github.com/BLITZ0BUCKZ0.svg?style=for-the-badge&label=sinners&color=bd0533&labelColor=f7cf9c"> <img width="23" src="https://file.garden/aOWSpRjTKyHZp9BV/68747470733a2f2f692e706f7374696d672e63632f35797078386d42512f494d475f313437362e676966.gif" alt="cross2">
+ </td>
+  <td align="center">
+<a href="https://hits.sh/github.com/BLITZ0BUCKZ0/"><img alt="Hits" src="https://hits.sh/github.com/BLITZ0BUCKZ0.svg?style=for-the-badge&label=sinners&color=bd0533&labelColor=f7cf9c">
+</td>
+<td align="right">
+ <img width="23" src="https://file.garden/aOWSpRjTKyHZp9BV/68747470733a2f2f692e706f7374696d672e63632f35797078386d42512f494d475f313437362e676966.gif" alt="cross2">
 </p>
  </td>
 </tr>
