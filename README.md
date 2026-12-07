@@ -47,7 +47,7 @@ testing for friend ignore this
 <a href="https://hits.sh/github.com/BLITZ0BUCKZ0/"><img alt="Hits" src="https://hits.sh/github.com/BLITZ0BUCKZ0.svg?style=for-the-badge&label=sinners&color=bd0533&labelColor=f7cf9c">
 </td>
 <td align="right">
- <img width="23" src="https://file.garden/aOWSpRjTKyHZp9BV/68747470733a2f2f692e706f7374696d672e63632f35797078386d42512f494d475f313437362e676966.gif" alt="cross2">
+ <img width="23" src="https://github.com/BLITZ0BUCKZ0/BLITZ0BUCKZ0/blob/main/assets/IMG_6160.gif" alt="cross2">
 </p>
  </td>
 </tr>
